@@ -28,8 +28,8 @@ window.JANAN_DB = {
     "heroSlides": [
       {
         "eyebrow": "Janan Watch",
-        "title": "Timeless Style.",
-        "highlight": "Made for You.",
+        "title": "WEAR YOUR TIME.",
+        "highlight": "DEFINE YOUR STYLE.",
         "text": "Discover premium watches designed to match your personality, style and every moment that matters.",
         "image": "/images/editorial/hero-steel-gold.webp",
         "ctaLabel": "Explore Collection",
