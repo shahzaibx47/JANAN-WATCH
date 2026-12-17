@@ -9,16 +9,14 @@ window.JANAN_DB = {
     "logo": "/images/brand/mark.webp",
     "tagline": "Time in Style",
     "description": "A premium watch boutique curating refined timepieces for people who treat style as a statement. Carefully selected designs, honest prices and dependable service across Pakistan.",
-    "whatsappNumber": "923001234567",
-    "email": "hello@jananwatch.pk",
-    "phone": "+92 300 123 4567",
+    "whatsappNumber": "923321845557",
+    "email": "abidkhan300021@gmail.com",
+    "phone": "+92 332 184 5557",
     "location": "Online boutique — delivering across Pakistan",
     "hours": "Mon – Sat, 10:00 AM – 8:00 PM (PKT)",
     "socials": {
-      "instagram": "https://www.instagram.com/",
-      "facebook": "https://www.facebook.com/",
-      "tiktok": "https://www.tiktok.com/",
-      "youtube": "https://www.youtube.com/"
+      "instagram": "https://www.instagram.com/janan_watch.pk",
+      "tiktok": "https://www.tiktok.com/@janan_watch.pk"
     },
     "announcements": [
       "Premium Quality",
