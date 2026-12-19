@@ -76,7 +76,7 @@ window.JANAN_DB = {
       "slug": "luxury",
       "name": "Luxury",
       "description": "Statement pieces with elevated finishing and deep, confident dials.",
-      "image": "/images/watches/nautilus-ice-blue.jpg",
+      "image": "/images/watches/patek-phillip.jpg",
       "order": 1
     },
     {
@@ -84,7 +84,7 @@ window.JANAN_DB = {
       "slug": "classic",
       "name": "Classic",
       "description": "Clean, versatile designs that look right in every decade.",
-      "image": "/images/watches/prx-silver.jpg",
+      "image": "/images/watches/tissot-semi-auto.jpg",
       "order": 2
     },
     {
@@ -92,7 +92,7 @@ window.JANAN_DB = {
       "slug": "chronograph",
       "name": "Chronograph",
       "description": "Technical dials and precise complication for the detail-minded.",
-      "image": "/images/watches/big-bang-white-ceramic.jpg",
+      "image": "/images/watches/hublot-semi-automatic.jpg",
       "order": 3
     },
     {
@@ -100,7 +100,7 @@ window.JANAN_DB = {
       "slug": "sports",
       "name": "Sports",
       "description": "Robust watches made for movement, travel and everyday adventure.",
-      "image": "/images/watches/nautilus-royal-blue.jpg",
+      "image": "/images/watches/rolex-gmt.jpg",
       "order": 4
     },
     {
@@ -108,8 +108,24 @@ window.JANAN_DB = {
       "slug": "modern",
       "name": "Modern",
       "description": "Contemporary ceramic and skeleton designs for a bold wrist presence.",
-      "image": "/images/watches/big-bang-black.jpg",
+      "image": "/images/watches/swiszone-diastar.jpg",
       "order": 5
+    },
+    {
+      "id": "cat_couple",
+      "slug": "couple",
+      "name": "Couple",
+      "description": "Matching his-and-hers timepieces for couples who wear their time together.",
+      "image": "/images/watches/rolex-couple.jpg",
+      "order": 6
+    },
+    {
+      "id": "cat_ladies",
+      "slug": "ladies",
+      "name": "Ladies",
+      "description": "Elegant, refined timepieces designed for her wrist.",
+      "image": "/images/watches/poruis-ladies.jpg",
+      "order": 7
     }
   ],
   "products": [
@@ -119,8 +135,8 @@ window.JANAN_DB = {
       "name": "Nautilus Ice Blue",
       "shortDescription": "Two-tone gold and steel icon with an ice-blue sunray dial and day window.",
       "description": "Nautilus Ice Blue is the centrepiece of the collection. A soft ice-blue dial with fine horizontal texture sits under a warm gold-tone bezel, catching light from every angle without ever looking loud.\n\nThe two-tone bracelet alternates brushed steel and polished gold links, tapering neatly to a secure clasp. A day window at three o'clock keeps the dial practical, while slim applied markers and luminous hands stay readable day or night.\n\nWear it with a dark sherwani for an evening function or with a plain white shirt for the office — it is equally at home in both.",
-      "price": 11499,
-      "salePrice": 8999,
+      "price": 7499,
+      "salePrice": 4999,
       "sku": "JW-LUX-001",
       "categoryId": "cat_luxury",
       "images": [
@@ -130,7 +146,7 @@ window.JANAN_DB = {
       ],
       "stock": 10,
       "specs": {
-        "brand": "Janan Watch",
+        "brand": "Patek Philippe",
         "model": "Nautilus Ice Blue",
         "movement": "Japanese Quartz",
         "caseMaterial": "Gold-Tone & Stainless Steel",
@@ -150,12 +166,12 @@ window.JANAN_DB = {
         "luxury",
         "day-date"
       ],
-      "featured": true,
+      "featured": false,
       "newArrival": true,
       "bestSeller": true,
       "status": "published",
       "createdAt": "2026-12-08T10:00:00.000Z",
-      "updatedAt": "2026-12-15T10:00:00.000Z"
+      "updatedAt": "2026-12-19T10:00:00.000Z"
     },
     {
       "id": "p_nautilus_royal_blue",
@@ -163,8 +179,8 @@ window.JANAN_DB = {
       "name": "Nautilus Royal Blue",
       "shortDescription": "Sunburst royal-blue dial with gold bezel, day-date window and two-tone bracelet.",
       "description": "Nautilus Royal Blue is a study in colour done tastefully. The dial shifts from deep navy to bright cobalt as light moves across it, framed by a brushed gold-tone bezel and a rounded octagonal case.\n\nA day-date window at three o'clock keeps the layout practical, while applied markers and luminous hands add depth. The two-tone bracelet combines steel and gold links for a finish that works with both formal and casual outfits.\n\nIt pairs naturally with blues, greys and crisp whites — an easy answer for weddings, dinners and everyday polish.",
-      "price": 10999,
-      "salePrice": 8499,
+      "price": 7499,
+      "salePrice": 4999,
       "sku": "JW-SPT-002",
       "categoryId": "cat_sports",
       "images": [
@@ -174,7 +190,7 @@ window.JANAN_DB = {
       ],
       "stock": 14,
       "specs": {
-        "brand": "Janan Watch",
+        "brand": "Patek Philippe",
         "model": "Nautilus Royal Blue",
         "movement": "Japanese Quartz",
         "caseMaterial": "Gold-Tone & Stainless Steel",
@@ -194,12 +210,12 @@ window.JANAN_DB = {
         "sports",
         "gift"
       ],
-      "featured": true,
+      "featured": false,
       "newArrival": false,
       "bestSeller": true,
       "status": "published",
       "createdAt": "2026-10-12T10:00:00.000Z",
-      "updatedAt": "2026-12-10T10:00:00.000Z"
+      "updatedAt": "2026-12-19T10:00:00.000Z"
     },
     {
       "id": "p_nautilus_black_gold",
@@ -207,8 +223,8 @@ window.JANAN_DB = {
       "name": "Nautilus Black Gold",
       "shortDescription": "Lacquer-black dial with gold Arabic numerals, gold bezel and two-tone bracelet.",
       "description": "Nautilus Black Gold is warm, confident and unmistakably occasion-ready. A lacquer-black dial is set with bold gold-tone Arabic numerals and matching hands, framed by a brushed gold bezel that catches evening light.\n\nThe two-tone bracelet alternates steel and gold links, giving the watch real presence on the wrist without feeling heavy. A day-date window sits neatly at three o'clock.\n\nWear it for celebrations, formal evenings, or any day that deserves a little more ceremony.",
-      "price": 10999,
-      "salePrice": 8299,
+      "price": 7499,
+      "salePrice": 4999,
       "sku": "JW-SPT-003",
       "categoryId": "cat_sports",
       "images": [
@@ -218,7 +234,7 @@ window.JANAN_DB = {
       ],
       "stock": 11,
       "specs": {
-        "brand": "Janan Watch",
+        "brand": "Patek Philippe",
         "model": "Nautilus Black Gold",
         "movement": "Japanese Quartz",
         "caseMaterial": "Gold-Tone & Stainless Steel",
@@ -243,7 +259,7 @@ window.JANAN_DB = {
       "bestSeller": false,
       "status": "published",
       "createdAt": "2026-12-05T10:00:00.000Z",
-      "updatedAt": "2026-12-14T10:00:00.000Z"
+      "updatedAt": "2026-12-19T10:00:00.000Z"
     },
     {
       "id": "p_nautilus_emerald",
@@ -251,8 +267,8 @@ window.JANAN_DB = {
       "name": "Nautilus Emerald",
       "shortDescription": "Emerald green sunray dial with gold bezel and two-tone bracelet.",
       "description": "Nautilus Emerald brings a restrained shot of colour to a classic silhouette. The emerald-green dial has a fine sunray finish, bordered by a brushed gold-tone bezel that adds warmth without noise.\n\nThe two-tone bracelet is comfortable for long wear and gives the watch a refined, jewellery-like finish. Applied markers and a discreet date window keep the dial balanced.\n\nA natural choice when you want something distinctive but still entirely appropriate for work or a formal dinner.",
-      "price": 11499,
-      "salePrice": 8799,
+      "price": 7499,
+      "salePrice": 4999,
       "sku": "JW-LUX-004",
       "categoryId": "cat_luxury",
       "images": [
@@ -262,7 +278,7 @@ window.JANAN_DB = {
       ],
       "stock": 9,
       "specs": {
-        "brand": "Janan Watch",
+        "brand": "Patek Philippe",
         "model": "Nautilus Emerald",
         "movement": "Japanese Quartz",
         "caseMaterial": "Gold-Tone & Stainless Steel",
@@ -281,12 +297,12 @@ window.JANAN_DB = {
         "two-tone",
         "luxury"
       ],
-      "featured": true,
+      "featured": false,
       "newArrival": false,
       "bestSeller": false,
       "status": "published",
       "createdAt": "2026-10-28T10:00:00.000Z",
-      "updatedAt": "2026-12-08T10:00:00.000Z"
+      "updatedAt": "2026-12-19T10:00:00.000Z"
     },
     {
       "id": "p_prx_black",
@@ -294,8 +310,8 @@ window.JANAN_DB = {
       "name": "PRX Black",
       "shortDescription": "Slim black sunray dial with integrated steel bracelet and date window.",
       "description": "PRX Black is the everyday minimalist. A clean black sunray dial sits in a slim, angular steel case with an integrated bracelet that flows straight into the lugs.\n\nThe flat-link bracelet is brushed on top and polished along the edges, giving it a quiet, tailored look that slips easily under a shirt cuff. A date window at three o'clock and slim baton hands keep the dial uncluttered.\n\nIt is the watch you reach for when you want to look put together without thinking about it — office, dinner or weekend.",
-      "price": 6299,
-      "salePrice": 4799,
+      "price": 6999,
+      "salePrice": 4500,
       "sku": "JW-CLS-005",
       "categoryId": "cat_classic",
       "images": [
@@ -305,7 +321,7 @@ window.JANAN_DB = {
       ],
       "stock": 20,
       "specs": {
-        "brand": "Janan Watch",
+        "brand": "Tissot",
         "model": "PRX Black",
         "movement": "Japanese Quartz",
         "caseMaterial": "Stainless Steel",
@@ -330,7 +346,7 @@ window.JANAN_DB = {
       "bestSeller": true,
       "status": "published",
       "createdAt": "2026-09-20T10:00:00.000Z",
-      "updatedAt": "2026-12-01T10:00:00.000Z"
+      "updatedAt": "2026-12-19T10:00:00.000Z"
     },
     {
       "id": "p_prx_silver",
@@ -338,8 +354,8 @@ window.JANAN_DB = {
       "name": "PRX Silver",
       "shortDescription": "Automatic silver-white sunray dial with integrated steel bracelet and exhibition caseback.",
       "description": "PRX Silver takes the same sharp, integrated silhouette and dresses it in silver-white. The sunray dial glows softly in daylight and stays legible in low light, held by slim baton hands and a fine minute track.\n\nInside ticks a self-winding automatic movement, visible through the exhibition caseback — a detail worth turning the watch over for. The flat-link steel bracelet tapers smoothly to the clasp for a close, comfortable fit.\n\nA refined everyday piece that works with a suit, a kurta or a plain tee.",
-      "price": 8299,
-      "salePrice": 6499,
+      "price": 6999,
+      "salePrice": 4500,
       "sku": "JW-CLS-006",
       "categoryId": "cat_classic",
       "images": [
@@ -349,7 +365,7 @@ window.JANAN_DB = {
       ],
       "stock": 12,
       "specs": {
-        "brand": "Janan Watch",
+        "brand": "Tissot",
         "model": "PRX Silver",
         "movement": "Automatic (Self-Winding)",
         "caseMaterial": "Stainless Steel",
@@ -373,7 +389,7 @@ window.JANAN_DB = {
       "bestSeller": false,
       "status": "published",
       "createdAt": "2026-11-18T10:00:00.000Z",
-      "updatedAt": "2026-12-09T10:00:00.000Z"
+      "updatedAt": "2026-12-19T10:00:00.000Z"
     },
     {
       "id": "p_prx_green",
@@ -381,8 +397,8 @@ window.JANAN_DB = {
       "name": "PRX Green",
       "shortDescription": "Emerald green sunray dial with integrated steel bracelet and date window.",
       "description": "PRX Green adds colour to the integrated-bracelet formula. The emerald-green dial has a fine sunray finish that shifts from deep forest to bright emerald as the wrist moves.\n\nThe slim angular case and flat-link steel bracelet keep the profile sharp and comfortable, while a date window at three o'clock keeps it practical. The dial is clean and readable at a glance.\n\nAn easy way to bring a little personality to office and weekend wear alike.",
-      "price": 6499,
-      "salePrice": 4999,
+      "price": 6999,
+      "salePrice": 4500,
       "sku": "JW-CLS-007",
       "categoryId": "cat_classic",
       "images": [
@@ -392,7 +408,7 @@ window.JANAN_DB = {
       ],
       "stock": 16,
       "specs": {
-        "brand": "Janan Watch",
+        "brand": "Tissot",
         "model": "PRX Green",
         "movement": "Japanese Quartz",
         "caseMaterial": "Stainless Steel",
@@ -416,7 +432,7 @@ window.JANAN_DB = {
       "bestSeller": false,
       "status": "published",
       "createdAt": "2026-11-28T10:00:00.000Z",
-      "updatedAt": "2026-12-11T10:00:00.000Z"
+      "updatedAt": "2026-12-19T10:00:00.000Z"
     },
     {
       "id": "p_big_bang_white_ceramic",
@@ -424,8 +440,8 @@ window.JANAN_DB = {
       "name": "Big Bang White Ceramic",
       "shortDescription": "White ceramic case, black skeleton chronograph dial and black leather strap.",
       "description": "Big Bang White Ceramic is for the person who likes to make an entrance. A crisp white case frames a black skeleton chronograph dial, where layered sub-dials and exposed mechanics give the face real depth.\n\nSix visible screws on the bezel and a black leather strap give it a bold, sporty character that stands out from a sea of steel watches. The pushers and crown are easy to reach and positive to press.\n\nA conversation piece for evening wear and a natural centrepiece for a growing collection.",
-      "price": 9999,
-      "salePrice": 7999,
+      "price": 5999,
+      "salePrice": 3999,
       "sku": "JW-CHR-008",
       "categoryId": "cat_chrono",
       "images": [
@@ -435,7 +451,7 @@ window.JANAN_DB = {
       ],
       "stock": 8,
       "specs": {
-        "brand": "Janan Watch",
+        "brand": "Hublot",
         "model": "Big Bang White Ceramic",
         "movement": "Japanese Quartz Chronograph",
         "caseMaterial": "White Ceramic-Coated Stainless Steel",
@@ -455,12 +471,12 @@ window.JANAN_DB = {
         "white",
         "leather"
       ],
-      "featured": true,
+      "featured": false,
       "newArrival": true,
       "bestSeller": true,
       "status": "published",
       "createdAt": "2026-12-12T10:00:00.000Z",
-      "updatedAt": "2026-12-15T10:00:00.000Z"
+      "updatedAt": "2026-12-19T10:00:00.000Z"
     },
     {
       "id": "p_big_bang_black",
@@ -468,8 +484,8 @@ window.JANAN_DB = {
       "name": "Big Bang Black",
       "shortDescription": "Gunmetal case with black skeleton chronograph dial and black leather strap.",
       "description": "Big Bang Black keeps the bold architecture of the Big Bang line in a stealthy all-dark finish. A gunmetal case surrounds a black skeleton chronograph dial, with sub-dials and exposed mechanics peeking through the open-worked layers.\n\nThe black leather strap matches the case for a clean, monochrome look. Visible bezel screws and slim chronograph pushers add the signature technical feel.\n\nA strong choice for evenings out and for anyone who prefers dark, understated hardware with a lot of character.",
-      "price": 9499,
-      "salePrice": 7499,
+      "price": 5999,
+      "salePrice": 3999,
       "sku": "JW-MOD-009",
       "categoryId": "cat_modern",
       "images": [
@@ -479,7 +495,7 @@ window.JANAN_DB = {
       ],
       "stock": 10,
       "specs": {
-        "brand": "Janan Watch",
+        "brand": "Hublot",
         "model": "Big Bang Black",
         "movement": "Japanese Quartz Chronograph",
         "caseMaterial": "Gunmetal Stainless Steel",
@@ -504,7 +520,7 @@ window.JANAN_DB = {
       "bestSeller": false,
       "status": "published",
       "createdAt": "2026-11-22T10:00:00.000Z",
-      "updatedAt": "2026-12-07T10:00:00.000Z"
+      "updatedAt": "2026-12-19T10:00:00.000Z"
     },
     {
       "id": "p_big_bang_white",
@@ -512,8 +528,8 @@ window.JANAN_DB = {
       "name": "Big Bang White",
       "shortDescription": "White ceramic case with black skeleton chronograph dial and white leather strap.",
       "description": "Big Bang White takes the line's bold silhouette and brightens it further with a white leather strap on a white case. The black skeleton chronograph dial provides strong contrast, with sub-dials and open-worked layers that reward a closer look.\n\nThe strap is supple from the first wear and pairs neatly with the white case and bezel screws. Pushers are crisp and easy to use for the chronograph function.\n\nA fresh, high-contrast piece that works best with smart-casual outfits and summer evenings.",
-      "price": 9499,
-      "salePrice": 7499,
+      "price": 5999,
+      "salePrice": 3999,
       "sku": "JW-CHR-010",
       "categoryId": "cat_chrono",
       "images": [
@@ -523,7 +539,7 @@ window.JANAN_DB = {
       ],
       "stock": 8,
       "specs": {
-        "brand": "Janan Watch",
+        "brand": "Hublot",
         "model": "Big Bang White",
         "movement": "Japanese Quartz Chronograph",
         "caseMaterial": "White Ceramic-Coated Stainless Steel",
@@ -548,7 +564,7 @@ window.JANAN_DB = {
       "bestSeller": false,
       "status": "published",
       "createdAt": "2026-10-05T10:00:00.000Z",
-      "updatedAt": "2026-12-03T10:00:00.000Z"
+      "updatedAt": "2026-12-19T10:00:00.000Z"
     },
     {
       "id": "p_classic_fusion_white",
@@ -556,8 +572,8 @@ window.JANAN_DB = {
       "name": "Classic Fusion White",
       "shortDescription": "All-white ceramic case and dial with a white leather strap and signature buckle.",
       "description": "Classic Fusion White is the cleanest piece in the collection. A matte white ceramic case and matching white dial create a calm, monochrome look, broken only by slim silver-tone hands and applied hour markers.\n\nA white leather strap with a brushed signature buckle completes the design, keeping the profile light and comfortable on the wrist. The sub-dial at six adds a quiet mechanical detail.\n\nA refined, modern choice for daytime events, summer outfits and anyone who prefers minimal design with presence.",
-      "price": 8999,
-      "salePrice": 6999,
+      "price": 5999,
+      "salePrice": 3999,
       "sku": "JW-LUX-011",
       "categoryId": "cat_luxury",
       "images": [
@@ -567,7 +583,7 @@ window.JANAN_DB = {
       ],
       "stock": 7,
       "specs": {
-        "brand": "Janan Watch",
+        "brand": "Hublot",
         "model": "Classic Fusion White",
         "movement": "Japanese Quartz",
         "caseMaterial": "White Ceramic",
@@ -592,7 +608,893 @@ window.JANAN_DB = {
       "bestSeller": false,
       "status": "published",
       "createdAt": "2026-12-10T10:00:00.000Z",
-      "updatedAt": "2026-12-15T10:00:00.000Z"
+      "updatedAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": "p_tissot_semi_auto",
+      "slug": "tissot-semi-auto",
+      "name": "Tissot PRX Semi Automatic",
+      "shortDescription": "Ice-blue sunray dial, slim steel case and integrated bracelet — available in multiple colours.",
+      "description": "The Tissot PRX Semi Automatic brings the sharp, integrated-bracelet look into an easy everyday watch. The ice-blue sunray dial shifts softly in the light, framed by a brushed tonneau-shaped case and slim baton markers.\n\nThe flat-link stainless-steel bracelet flows straight into the case for a seamless, tailored profile that sits comfortably under a cuff. The same model is available in silver, blue and green dial variants — mention your preferred colour when ordering on WhatsApp.\n\nA clean, modern classic that works just as well at the office as it does on a weekend outing.",
+      "price": 6999,
+      "salePrice": 4500,
+      "sku": "JW-CLS-012",
+      "categoryId": "cat_classic",
+      "images": [
+        "/images/watches/tissot-semi-auto.jpg",
+        "/images/watches/tissot-semi-auto-1.jpg",
+        "/images/watches/tissot-semi-auto-2.jpg",
+        "/images/watches/tissot-semi-auto-3.jpg",
+        "/images/watches/tissot-semi-auto-4.jpg"
+      ],
+      "stock": 15,
+      "specs": {
+        "brand": "Tissot",
+        "model": "PRX Semi Automatic",
+        "movement": "Japanese Quartz",
+        "caseMaterial": "Stainless Steel",
+        "caseSize": "40 mm",
+        "dialColor": "Ice Blue Sunray",
+        "strapMaterial": "Stainless Steel",
+        "strapColor": "Silver",
+        "waterResistance": "5 ATM",
+        "glass": "Sapphire-Coated Mineral",
+        "gender": "Men",
+        "warranty": "1 Year Brand Warranty"
+      },
+      "tags": [
+        "tissot",
+        "prx",
+        "semi automatic",
+        "ice blue",
+        "steel",
+        "classic"
+      ],
+      "featured": false,
+      "newArrival": true,
+      "bestSeller": false,
+      "status": "published",
+      "createdAt": "2026-12-18T14:15:00.000Z",
+      "updatedAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": "p_rolex_couple",
+      "slug": "rolex-couple",
+      "name": "Rolex Couple",
+      "shortDescription": "A matching his-and-hers GMT set in two-tone gold, full gold and steel — made for couples who wear their time together.",
+      "description": "The Rolex Couple set is the gift that speaks for both of you. Built on the iconic GMT-Master II silhouette, the collection pairs two-tone gold and steel, full yellow-gold and steel finishes so you can choose a matching his-and-hers combination.\n\nEach watch carries a deep black dial with luminous hour markers, a 24-hour bezel with coloured ceramic inlays, a magnified date window and the signature five-link Jubilee-style bracelet. The 40 mm case wears confidently on every wrist.\n\nPresented in a signature green gift box, it is a ready-made choice for weddings, anniversaries and every milestone worth marking together.",
+      "price": 14999,
+      "salePrice": 9999,
+      "sku": "JW-CPL-013",
+      "categoryId": "cat_couple",
+      "images": [
+        "/images/watches/rolex-couple.jpg",
+        "/images/watches/rolex-couple-1.jpg",
+        "/images/watches/rolex-couple-2.jpg",
+        "/images/watches/rolex-couple-3.jpg",
+        "/images/watches/rolex-couple-4.jpg",
+        "/images/watches/rolex-couple-5.jpg"
+      ],
+      "stock": 6,
+      "specs": {
+        "brand": "Rolex",
+        "model": "GMT-Master II Couple Set",
+        "movement": "Automatic (Self-Winding)",
+        "caseMaterial": "Two-Tone Gold & Stainless Steel",
+        "caseSize": "40 mm",
+        "dialColor": "Black",
+        "strapMaterial": "Two-Tone Stainless Steel",
+        "strapColor": "Gold & Silver",
+        "waterResistance": "10 ATM",
+        "glass": "Sapphire-Coated Mineral",
+        "gender": "Unisex",
+        "warranty": "1 Year Brand Warranty"
+      },
+      "tags": [
+        "rolex",
+        "couple",
+        "gmt",
+        "two-tone",
+        "gift set",
+        "his and hers"
+      ],
+      "featured": true,
+      "newArrival": true,
+      "bestSeller": false,
+      "status": "published",
+      "createdAt": "2026-12-19T09:00:00.000Z",
+      "updatedAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": "p_rolex_datejust",
+      "slug": "rolex-datejust",
+      "name": "Rolex Datejust",
+      "shortDescription": "Black dial, fluted steel bezel and magnified date window on a Jubilee-style bracelet.",
+      "description": "Rolex Datejust is the definition of a do-everything luxury watch. A glossy black dial sets off polished hands, luminous markers and the signature magnified date window at three o'clock.\n\nThe fluted bezel catches the light from every angle, while the five-link Jubilee-style steel bracelet wraps smoothly around the wrist for all-day comfort. The 41 mm case has real presence without feeling bulky.\n\nFrom a white shirt in the boardroom to a shalwar kameez on Eid, this is the watch that never looks out of place.",
+      "price": 5499,
+      "salePrice": 3500,
+      "sku": "JW-LUX-014",
+      "categoryId": "cat_luxury",
+      "images": [
+        "/images/watches/rolex-datejust.jpg"
+      ],
+      "stock": 10,
+      "specs": {
+        "brand": "Rolex",
+        "model": "Oyster Perpetual Datejust",
+        "movement": "Japanese Quartz",
+        "caseMaterial": "Stainless Steel",
+        "caseSize": "41 mm",
+        "dialColor": "Black",
+        "strapMaterial": "Stainless Steel",
+        "strapColor": "Silver",
+        "waterResistance": "5 ATM",
+        "glass": "Sapphire-Coated Mineral",
+        "gender": "Men",
+        "warranty": "1 Year Brand Warranty"
+      },
+      "tags": [
+        "rolex",
+        "datejust",
+        "black dial",
+        "fluted bezel",
+        "jubilee",
+        "luxury"
+      ],
+      "featured": false,
+      "newArrival": true,
+      "bestSeller": false,
+      "status": "published",
+      "createdAt": "2026-12-18T15:30:00.000Z",
+      "updatedAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": "p_hublot_big_bang",
+      "slug": "hublot-big-bang",
+      "name": "Hublot Big Bang",
+      "shortDescription": "All-white ceramic Big Bang with a clean white dial and textured white leather strap.",
+      "description": "Hublot Big Bang in all-white is bold, fresh and impossible to ignore. The round ceramic case and bezel are held by six signature screws, framing a bright white dial with applied Arabic numerals and slim silver hands.\n\nThe textured white leather strap matches the case perfectly and stays comfortable through long wear. A date window at three o'clock keeps the dial practical.\n\nA standout piece for summer outfits, daytime events and anyone who wants their watch to make a statement.",
+      "price": 4499,
+      "salePrice": 2999,
+      "sku": "JW-MOD-015",
+      "categoryId": "cat_modern",
+      "images": [
+        "/images/watches/hublot-big-bang.jpg",
+        "/images/watches/hublot-big-bang-1.jpg",
+        "/images/watches/hublot-big-bang-2.jpg",
+        "/images/watches/hublot-big-bang-3.jpg",
+        "/images/watches/hublot-big-bang-4.jpg"
+      ],
+      "stock": 12,
+      "specs": {
+        "brand": "Hublot",
+        "model": "Big Bang Quartz",
+        "movement": "Japanese Quartz",
+        "caseMaterial": "White Ceramic-Coated Stainless Steel",
+        "caseSize": "42 mm",
+        "dialColor": "White",
+        "strapMaterial": "Genuine Leather",
+        "strapColor": "White",
+        "waterResistance": "5 ATM",
+        "glass": "Sapphire-Coated Mineral",
+        "gender": "Men",
+        "warranty": "1 Year Brand Warranty"
+      },
+      "tags": [
+        "hublot",
+        "big bang",
+        "white ceramic",
+        "leather",
+        "modern"
+      ],
+      "featured": false,
+      "newArrival": true,
+      "bestSeller": false,
+      "status": "published",
+      "createdAt": "2026-12-18T14:30:00.000Z",
+      "updatedAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": "p_tissot_chronograph",
+      "slug": "tissot-chronograph",
+      "name": "Tissot Chronograph",
+      "shortDescription": "Three-sub-dial Tissot chronograph with rose-gold case and brown leather strap — all colours and quantity available.",
+      "description": "The Tissot Chronograph is a proper complication at an honest price. Three recessed sub-dials track the chronograph function, while a rose-gold-tone case and bezel add warmth around the crisp white dial.\n\nA stitched brown leather strap keeps it comfortable and classic, and the pushers beside the crown are easy to reach and positive to press. The rose-gold accents on the hands and markers tie the whole look together.\n\nAll colours and quantities are available — message us on WhatsApp for the full colour range and current stock before it sells out.",
+      "price": 5999,
+      "salePrice": 3999,
+      "sku": "JW-CHR-016",
+      "categoryId": "cat_chrono",
+      "images": [
+        "/images/watches/tissot-chronograph.jpg",
+        "/images/watches/tissot-chronograph-1.jpg",
+        "/images/watches/tissot-chronograph-2.jpg",
+        "/images/watches/tissot-chronograph-3.jpg"
+      ],
+      "stock": 18,
+      "specs": {
+        "brand": "Tissot",
+        "model": "1853 Chronograph",
+        "movement": "Japanese Quartz Chronograph",
+        "caseMaterial": "Rose-Gold-Tone Stainless Steel",
+        "caseSize": "42 mm",
+        "dialColor": "White",
+        "strapMaterial": "Genuine Leather",
+        "strapColor": "Brown",
+        "waterResistance": "5 ATM",
+        "glass": "Sapphire-Coated Mineral",
+        "gender": "Men",
+        "warranty": "1 Year Brand Warranty"
+      },
+      "tags": [
+        "tissot",
+        "chronograph",
+        "all colours",
+        "leather",
+        "rose gold"
+      ],
+      "featured": true,
+      "newArrival": true,
+      "bestSeller": false,
+      "status": "published",
+      "createdAt": "2026-12-19T08:30:00.000Z",
+      "updatedAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": "p_tag_heuer_carrera",
+      "slug": "tag-heuer-carrera",
+      "name": "TAG Heuer Carrera Calibre 5",
+      "shortDescription": "Blue sunray dial with day-date windows and brushed steel bracelet — a motorsport icon for every day.",
+      "description": "TAG Heuer Carrera Calibre 5 carries decades of racing heritage in a clean, modern silhouette. The blue sunray dial changes shade with every movement of the wrist, framed by a polished steel bezel and slim baton markers.\n\nA day-date window sits at three o'clock, while the brushed steel bracelet tapers elegantly to the clasp. The automatic movement keeps time with quiet precision.\n\nAvailable in several dial colours — this blue is the one that pairs with everything from a black kurta to a navy suit.",
+      "price": 5499,
+      "salePrice": 3599,
+      "sku": "JW-CLS-017",
+      "categoryId": "cat_classic",
+      "images": [
+        "/images/watches/tag-heuer-carrera.jpg",
+        "/images/watches/tag-heuer-carrera-1.jpg",
+        "/images/watches/tag-heuer-carrera-2.jpg",
+        "/images/watches/tag-heuer-carrera-3.jpg",
+        "/images/watches/tag-heuer-carrera-4.jpg",
+        "/images/watches/tag-heuer-carrera-5.jpg"
+      ],
+      "stock": 10,
+      "specs": {
+        "brand": "TAG Heuer",
+        "model": "Carrera Calibre 5",
+        "movement": "Automatic (Self-Winding)",
+        "caseMaterial": "Stainless Steel",
+        "caseSize": "41 mm",
+        "dialColor": "Blue Sunray",
+        "strapMaterial": "Stainless Steel",
+        "strapColor": "Silver",
+        "waterResistance": "10 ATM",
+        "glass": "Sapphire-Coated Mineral",
+        "gender": "Men",
+        "warranty": "1 Year Brand Warranty"
+      },
+      "tags": [
+        "tag heuer",
+        "carrera",
+        "calibre 5",
+        "blue dial",
+        "automatic",
+        "classic"
+      ],
+      "featured": false,
+      "newArrival": true,
+      "bestSeller": false,
+      "status": "published",
+      "createdAt": "2026-12-18T17:15:00.000Z",
+      "updatedAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": "p_hublot_semi_automatic",
+      "slug": "hublot-semi-automatic",
+      "name": "Hublot Semi Automatic",
+      "shortDescription": "White ceramic case, black skeleton chronograph dial with exposed mechanics and white leather strap.",
+      "description": "The Hublot Semi Automatic puts its mechanics on show. A white ceramic case and six-screw bezel surround a black open-worked skeleton dial, where layered silver gears and sub-dials give the face real depth.\n\nA white leather strap keeps the look bright and modern, balanced by the dark skeleton dial and polished hands. The pushers and crown sit neatly on the right side for a bold, technical profile.\n\nA head-turner for evening events and a strong centrepiece for anyone who loves skeleton design.",
+      "price": 5999,
+      "salePrice": 3999,
+      "sku": "JW-CHR-018",
+      "categoryId": "cat_chrono",
+      "images": [
+        "/images/watches/hublot-semi-automatic.jpg",
+        "/images/watches/hublot-semi-automatic-1.jpg",
+        "/images/watches/hublot-semi-automatic-2.jpg",
+        "/images/watches/hublot-semi-automatic-3.jpg",
+        "/images/watches/hublot-semi-automatic-4.jpg",
+        "/images/watches/hublot-semi-automatic-5.jpg"
+      ],
+      "stock": 9,
+      "specs": {
+        "brand": "Hublot",
+        "model": "Big Bang Skeleton Semi Automatic",
+        "movement": "Automatic-Style Skeleton Chronograph",
+        "caseMaterial": "White Ceramic-Coated Stainless Steel",
+        "caseSize": "44 mm",
+        "dialColor": "Skeleton Black",
+        "strapMaterial": "Genuine Leather",
+        "strapColor": "White",
+        "waterResistance": "5 ATM",
+        "glass": "Sapphire-Coated Mineral",
+        "gender": "Men",
+        "warranty": "1 Year Brand Warranty"
+      },
+      "tags": [
+        "hublot",
+        "big bang",
+        "skeleton",
+        "semi automatic",
+        "chronograph",
+        "ceramic"
+      ],
+      "featured": false,
+      "newArrival": true,
+      "bestSeller": false,
+      "status": "published",
+      "createdAt": "2026-12-18T17:00:00.000Z",
+      "updatedAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": "p_patek_phillip",
+      "slug": "patek-phillip",
+      "name": "Patek Philippe Nautilus",
+      "shortDescription": "The iconic rounded octagonal Nautilus in two-tone gold and steel with a deep blue sunray dial.",
+      "description": "Patek Philippe Nautilus is the quiet flex. The rounded octagonal bezel in warm gold-tone frames a deep blue horizontally embossed dial that shifts from navy to cobalt in the light.\n\nA two-tone bracelet alternates brushed steel and polished gold links for a jewellery-like finish, while luminous baton markers and a day-date window keep the dial practical. The 40 mm case wears sleek and confident.\n\nThe Nautilus is also available in green, dark blue, light blue and silver dial variants — ask us on WhatsApp for the current selection.",
+      "price": 7499,
+      "salePrice": 4999,
+      "sku": "JW-LUX-019",
+      "categoryId": "cat_luxury",
+      "images": [
+        "/images/watches/patek-phillip.jpg",
+        "/images/watches/patek-phillip-1.jpg",
+        "/images/watches/patek-phillip-2.jpg",
+        "/images/watches/patek-phillip-3.jpg",
+        "/images/watches/patek-phillip-4.jpg",
+        "/images/watches/patek-phillip-5.jpg",
+        "/images/watches/patek-phillip-6.jpg"
+      ],
+      "stock": 8,
+      "specs": {
+        "brand": "Patek Philippe",
+        "model": "Nautilus",
+        "movement": "Japanese Quartz",
+        "caseMaterial": "Gold-Tone & Stainless Steel",
+        "caseSize": "40 mm",
+        "dialColor": "Blue Sunray",
+        "strapMaterial": "Two-Tone Stainless Steel",
+        "strapColor": "Gold & Silver",
+        "waterResistance": "5 ATM",
+        "glass": "Sapphire-Coated Mineral",
+        "gender": "Men",
+        "warranty": "1 Year Brand Warranty"
+      },
+      "tags": [
+        "patek philippe",
+        "nautilus",
+        "blue dial",
+        "two-tone",
+        "luxury"
+      ],
+      "featured": true,
+      "newArrival": true,
+      "bestSeller": false,
+      "status": "published",
+      "createdAt": "2026-12-19T08:45:00.000Z",
+      "updatedAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": "p_swiszone_diastar",
+      "slug": "swiszone-diastar",
+      "name": "Swiszone Diastar",
+      "shortDescription": "Black ceramic and steel day-date watch with a Roman numeral dial and two-tone ceramic bracelet.",
+      "description": "Swiszone Diastar is modern ceramic design with a classic heart. A glossy black oval bezel frames a white dial with bold black Roman numerals and a day-date window at three o'clock.\n\nThe two-tone black and white ceramic bracelet is the standout detail — light on the wrist, comfortable in summer and impossible to miss. Rose-gold, all-black, white and gold variants are also available in this collection.\n\nA confidence piece for everyday wear that looks far more expensive than its price.",
+      "price": 14999,
+      "salePrice": 9999,
+      "sku": "JW-MOD-020",
+      "categoryId": "cat_modern",
+      "images": [
+        "/images/watches/swiszone-diastar.jpg",
+        "/images/watches/swiszone-diastar-1.jpg",
+        "/images/watches/swiszone-diastar-2.jpg",
+        "/images/watches/swiszone-diastar-3.jpg",
+        "/images/watches/swiszone-diastar-4.jpg",
+        "/images/watches/swiszone-diastar-5.jpg"
+      ],
+      "stock": 7,
+      "specs": {
+        "brand": "Swiszone",
+        "model": "Diastar Day-Date",
+        "movement": "Japanese Quartz",
+        "caseMaterial": "Ceramic-Coated Stainless Steel",
+        "caseSize": "40 mm",
+        "dialColor": "White",
+        "strapMaterial": "Ceramic & Stainless Steel",
+        "strapColor": "White & Black",
+        "waterResistance": "5 ATM",
+        "glass": "Hardened Mineral",
+        "gender": "Unisex",
+        "warranty": "1 Year Brand Warranty"
+      },
+      "tags": [
+        "swiszone",
+        "diastar",
+        "ceramic",
+        "day-date",
+        "roman numerals",
+        "modern"
+      ],
+      "featured": false,
+      "newArrival": true,
+      "bestSeller": false,
+      "status": "published",
+      "createdAt": "2026-12-18T16:15:00.000Z",
+      "updatedAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": "p_rado",
+      "slug": "rado",
+      "name": "Rado DiaStar",
+      "shortDescription": "Glossy black ceramic DiaStar with a dark sunray dial, anchor emblem and ceramic link bracelet.",
+      "description": "Rado DiaStar is a design legend reborn in glossy black ceramic. The oval bezel and sculpted case catch the light like polished stone, framing a dark sunray dial with the signature red anchor emblem at twelve o'clock.\n\nA black ceramic link bracelet completes the monochrome look, while the date window at three o'clock keeps it practical. The square SUN day-date variants in blue, green, black and champagne are also part of this collection.\n\nScratch-resistant, sleek and effortlessly modern — a watch that looks right with both formals and streetwear.",
+      "price": 6999,
+      "salePrice": 4499,
+      "sku": "JW-CLS-021",
+      "categoryId": "cat_classic",
+      "images": [
+        "/images/watches/rado.jpg",
+        "/images/watches/rado-1.jpg",
+        "/images/watches/rado-2.jpg",
+        "/images/watches/rado-3.jpg",
+        "/images/watches/rado-4.jpg",
+        "/images/watches/rado-5.jpg",
+        "/images/watches/rado-6.jpg"
+      ],
+      "stock": 11,
+      "specs": {
+        "brand": "Rado",
+        "model": "DiaStar Ceramic",
+        "movement": "Japanese Quartz",
+        "caseMaterial": "Black Ceramic & Stainless Steel",
+        "caseSize": "38 mm",
+        "dialColor": "Black Sunray",
+        "strapMaterial": "Ceramic & Stainless Steel",
+        "strapColor": "Black & Silver",
+        "waterResistance": "5 ATM",
+        "glass": "Hardened Mineral",
+        "gender": "Men",
+        "warranty": "1 Year Brand Warranty"
+      },
+      "tags": [
+        "rado",
+        "diastar",
+        "ceramic",
+        "black",
+        "classic"
+      ],
+      "featured": false,
+      "newArrival": true,
+      "bestSeller": false,
+      "status": "published",
+      "createdAt": "2026-12-18T15:15:00.000Z",
+      "updatedAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": "p_cartier_ballon",
+      "slug": "cartier-ballon",
+      "name": "Cartier Ballon Bleu Semi Automatic",
+      "shortDescription": "Black guilloche dial, white Roman numerals and the signature blue-cabochon crown guard.",
+      "description": "Cartier Ballon Bleu is recognised in a single glance. The round steel case flows into a protected crown capped with a blue cabochon, while the black guilloche dial carries crisp white Roman numerals and blued-steel style hands.\n\nThe semi-automatic movement keeps time smoothly, and the black leather strap gives it a formal, evening-ready character. The domed sapphire-coated crystal adds depth to the dial.\n\nAn elegant dress watch for weddings, dinners and anyone who appreciates timeless French design.",
+      "price": 7499,
+      "salePrice": 4999,
+      "sku": "JW-LUX-022",
+      "categoryId": "cat_luxury",
+      "images": [
+        "/images/watches/cartier-ballon.jpg",
+        "/images/watches/cartier-ballon-1.jpg",
+        "/images/watches/cartier-ballon-2.jpg"
+      ],
+      "stock": 9,
+      "specs": {
+        "brand": "Cartier",
+        "model": "Ballon Bleu De Cartier",
+        "movement": "Automatic (Self-Winding)",
+        "caseMaterial": "Stainless Steel",
+        "caseSize": "42 mm",
+        "dialColor": "Black",
+        "strapMaterial": "Genuine Leather",
+        "strapColor": "Black",
+        "waterResistance": "5 ATM",
+        "glass": "Sapphire-Coated Mineral",
+        "gender": "Men",
+        "warranty": "1 Year Brand Warranty"
+      },
+      "tags": [
+        "cartier",
+        "ballon bleu",
+        "roman numerals",
+        "semi automatic",
+        "leather",
+        "luxury"
+      ],
+      "featured": false,
+      "newArrival": true,
+      "bestSeller": false,
+      "status": "published",
+      "createdAt": "2026-12-18T16:45:00.000Z",
+      "updatedAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": "p_patek_strap",
+      "slug": "patek-strap",
+      "name": "Patek Philippe Nautilus Strap",
+      "shortDescription": "Nautilus silhouette with a blue embossed dial, gold bezel and supple brown leather strap.",
+      "description": "Patek Philippe Nautilus Strap takes the same iconic rounded octagonal bezel and dresses it for a more casual wrist. The blue horizontally embossed dial is framed by a warm gold-tone bezel, with slim applied markers and hands that read cleanly at a glance.\n\nInstead of a bracelet, this version is paired with a supple brown leather strap that feels comfortable from the first wear and looks great with both formals and smart-casual outfits.\n\nAlso available with white and black dials on matching leather straps — ask on WhatsApp for the current options.",
+      "price": 5999,
+      "salePrice": 3999,
+      "sku": "JW-LUX-023",
+      "categoryId": "cat_luxury",
+      "images": [
+        "/images/watches/patek-strap.jpg",
+        "/images/watches/patek-strap-1.jpg",
+        "/images/watches/patek-strap-2.jpg"
+      ],
+      "stock": 10,
+      "specs": {
+        "brand": "Patek Philippe",
+        "model": "Nautilus Leather Strap",
+        "movement": "Japanese Quartz",
+        "caseMaterial": "Gold-Tone & Stainless Steel",
+        "caseSize": "40 mm",
+        "dialColor": "Blue Sunray",
+        "strapMaterial": "Genuine Leather",
+        "strapColor": "Brown",
+        "waterResistance": "5 ATM",
+        "glass": "Sapphire-Coated Mineral",
+        "gender": "Men",
+        "warranty": "1 Year Brand Warranty"
+      },
+      "tags": [
+        "patek philippe",
+        "nautilus",
+        "leather strap",
+        "blue dial",
+        "luxury"
+      ],
+      "featured": false,
+      "newArrival": true,
+      "bestSeller": false,
+      "status": "published",
+      "createdAt": "2026-12-18T14:45:00.000Z",
+      "updatedAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": "p_poruis_ladies",
+      "slug": "poruis-ladies",
+      "name": "Poruis Ladies",
+      "shortDescription": "Ladies gold-tone Poruis with a pearl-white dial, sparkling crystal markers and two-tone bracelet.",
+      "description": "Poruis Ladies is made to shine. A polished gold-tone bezel frames a pearl-white dial set with sparkling crystal hour markers and delicate gold hands.\n\nThe two-tone gold and steel bracelet feels light on the wrist and easy to style, whether with a casual kurta or an evening dress. The date window at three o'clock adds everyday practicality.\n\nAvailable in black, white and champagne dial variants — a graceful gift for her, presented in premium Janan Watch packaging.",
+      "price": 12999,
+      "salePrice": 8999,
+      "sku": "JW-LDS-024",
+      "categoryId": "cat_ladies",
+      "images": [
+        "/images/watches/poruis-ladies.jpg",
+        "/images/watches/poruis-ladies-1.jpg",
+        "/images/watches/poruis-ladies-2.jpg"
+      ],
+      "stock": 6,
+      "specs": {
+        "brand": "Poruis",
+        "model": "Ladies Gold Crystal",
+        "movement": "Japanese Quartz",
+        "caseMaterial": "Gold-Tone Stainless Steel",
+        "caseSize": "34 mm",
+        "dialColor": "White Pearl",
+        "strapMaterial": "Two-Tone Stainless Steel",
+        "strapColor": "Gold & Silver",
+        "waterResistance": "3 ATM",
+        "glass": "Hardened Mineral",
+        "gender": "Women",
+        "warranty": "1 Year Brand Warranty"
+      },
+      "tags": [
+        "poruis",
+        "ladies",
+        "female",
+        "women",
+        "gold",
+        "crystal",
+        "elegant"
+      ],
+      "featured": true,
+      "newArrival": true,
+      "bestSeller": false,
+      "status": "published",
+      "createdAt": "2026-12-19T08:15:00.000Z",
+      "updatedAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": "p_rolex_day_date",
+      "slug": "rolex-day-date",
+      "name": "Rolex Day-Date",
+      "shortDescription": "Bright blue dial, fluted steel bezel and day-date windows on a Jubilee-style steel bracelet.",
+      "description": "Rolex Day-Date brings a confident splash of colour to a classic silhouette. The bright blue dial glows in daylight, held by polished hands and markers and framed by a fluted steel bezel.\n\nDay and date windows sit under a magnifying lens at three o'clock, while the Jubilee-style steel bracelet adds a comfortable, refined finish. The 41 mm case has presence on the wrist without feeling heavy.\n\nAlso available in black, light blue, green and silver dials — a sharp, versatile piece for work and celebrations alike.",
+      "price": 6999,
+      "salePrice": 4499,
+      "sku": "JW-LUX-025",
+      "categoryId": "cat_luxury",
+      "images": [
+        "/images/watches/rolex-day-date.jpg",
+        "/images/watches/rolex-day-date-1.jpg",
+        "/images/watches/rolex-day-date-2.jpg",
+        "/images/watches/rolex-day-date-3.jpg",
+        "/images/watches/rolex-day-date-4.jpg",
+        "/images/watches/rolex-day-date-5.jpg"
+      ],
+      "stock": 10,
+      "specs": {
+        "brand": "Rolex",
+        "model": "Oyster Perpetual Day-Date",
+        "movement": "Japanese Quartz",
+        "caseMaterial": "Stainless Steel",
+        "caseSize": "41 mm",
+        "dialColor": "Blue Sunray",
+        "strapMaterial": "Stainless Steel",
+        "strapColor": "Silver",
+        "waterResistance": "5 ATM",
+        "glass": "Sapphire-Coated Mineral",
+        "gender": "Men",
+        "warranty": "1 Year Brand Warranty"
+      },
+      "tags": [
+        "rolex",
+        "day and date",
+        "day-date",
+        "blue dial",
+        "fluted bezel",
+        "luxury"
+      ],
+      "featured": false,
+      "newArrival": true,
+      "bestSeller": false,
+      "status": "published",
+      "createdAt": "2026-12-18T16:30:00.000Z",
+      "updatedAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": "p_gucci_ladies_square",
+      "slug": "gucci-ladies-square",
+      "name": "Gucci Ladies Square",
+      "shortDescription": "Trending square-dial Gucci ladies watch in gold-tone with a gold multi-link bracelet.",
+      "description": "Gucci Ladies Square is the trending article everyone is asking for. A slim rectangular gold-tone case frames a clean white dial with delicate gold hands and markers, finished with a dark glossy bezel for contrast.\n\nThe gold multi-link bracelet sits like jewellery on the wrist and is easy to adjust for a comfortable fit. Available in black, green and white dial variants.\n\nA fashionable statement piece that pairs beautifully with both eastern and western outfits.",
+      "price": 5499,
+      "salePrice": 3599,
+      "sku": "JW-LDS-026",
+      "categoryId": "cat_ladies",
+      "images": [
+        "/images/watches/gucci-ladies-square.jpg",
+        "/images/watches/gucci-ladies-square-1.jpg",
+        "/images/watches/gucci-ladies-square-2.jpg",
+        "/images/watches/gucci-ladies-square-3.jpg",
+        "/images/watches/gucci-ladies-square-4.jpg",
+        "/images/watches/gucci-ladies-square-5.jpg"
+      ],
+      "stock": 13,
+      "specs": {
+        "brand": "Gucci",
+        "model": "Ladies Square",
+        "movement": "Japanese Quartz",
+        "caseMaterial": "Gold-Tone Stainless Steel",
+        "caseSize": "22 × 30 mm",
+        "dialColor": "White",
+        "strapMaterial": "Gold-Tone Stainless Steel",
+        "strapColor": "Gold",
+        "waterResistance": "3 ATM",
+        "glass": "Hardened Mineral",
+        "gender": "Women",
+        "warranty": "1 Year Brand Warranty"
+      },
+      "tags": [
+        "gucci",
+        "ladies",
+        "female",
+        "women",
+        "square",
+        "gold",
+        "trending"
+      ],
+      "featured": false,
+      "newArrival": true,
+      "bestSeller": false,
+      "status": "published",
+      "createdAt": "2026-12-18T15:45:00.000Z",
+      "updatedAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": "p_rolex_gmt",
+      "slug": "rolex-gmt",
+      "name": "Rolex GMT-Master II",
+      "shortDescription": "Black-and-red 24-hour bezel, black dial and Oyster-style steel bracelet — built for movement.",
+      "description": "Rolex GMT-Master II is the traveller's icon. A black dial is framed by a black and red two-tone 24-hour ceramic bezel, with luminous hour markers and Mercedes-style hands that stay readable day or night.\n\nThe brushed Oyster-style steel bracelet is robust yet comfortable, and the magnified date window at three o'clock keeps everyday use practical. The 40 mm case wears with confident proportions.\n\nAvailable with black-green, blue-black and blue-red bezel combinations — ask us on WhatsApp for the full selection.",
+      "price": 6999,
+      "salePrice": 4599,
+      "sku": "JW-SPT-027",
+      "categoryId": "cat_sports",
+      "images": [
+        "/images/watches/rolex-gmt.jpg",
+        "/images/watches/rolex-gmt-1.jpg",
+        "/images/watches/rolex-gmt-2.jpg",
+        "/images/watches/rolex-gmt-3.jpg",
+        "/images/watches/rolex-gmt-4.jpg"
+      ],
+      "stock": 9,
+      "specs": {
+        "brand": "Rolex",
+        "model": "GMT-Master II",
+        "movement": "Japanese Quartz",
+        "caseMaterial": "Stainless Steel",
+        "caseSize": "40 mm",
+        "dialColor": "Black",
+        "strapMaterial": "Stainless Steel",
+        "strapColor": "Silver",
+        "waterResistance": "5 ATM",
+        "glass": "Sapphire-Coated Mineral",
+        "gender": "Men",
+        "warranty": "1 Year Brand Warranty"
+      },
+      "tags": [
+        "rolex",
+        "gmt",
+        "pepsi",
+        "ceramic bezel",
+        "sports"
+      ],
+      "featured": false,
+      "newArrival": true,
+      "bestSeller": false,
+      "status": "published",
+      "createdAt": "2026-12-18T17:30:00.000Z",
+      "updatedAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": "p_a_one_collection",
+      "slug": "a-one-collection",
+      "name": "A-One Collection",
+      "shortDescription": "Cushion-shaped steel case with a royal blue sunray dial and matching blue leather strap.",
+      "description": "A-One Collection is the affordable style upgrade your wrist has been waiting for. A cushion-shaped steel case frames a royal blue sunray dial that catches the light beautifully, with slim silver baton markers and hands.\n\nA blue leather strap ties the look together and stays comfortable all day. The design sits somewhere between classic and modern — dressy enough for an event, easy enough for daily wear.\n\nAlso available in cream, white, black, green, bronze and gold-tone variants — plenty of colours to match your wardrobe.",
+      "price": 5499,
+      "salePrice": 3599,
+      "sku": "JW-CLS-028",
+      "categoryId": "cat_classic",
+      "images": [
+        "/images/watches/a-one-collection.jpg",
+        "/images/watches/a-one-collection-1.jpg",
+        "/images/watches/a-one-collection-2.jpg",
+        "/images/watches/a-one-collection-3.jpg",
+        "/images/watches/a-one-collection-4.jpg",
+        "/images/watches/a-one-collection-5.jpg"
+      ],
+      "stock": 16,
+      "specs": {
+        "brand": "A-One",
+        "model": "Cushion Classic",
+        "movement": "Japanese Quartz",
+        "caseMaterial": "Stainless Steel",
+        "caseSize": "40 mm",
+        "dialColor": "Royal Blue Sunray",
+        "strapMaterial": "Genuine Leather",
+        "strapColor": "Blue",
+        "waterResistance": "5 ATM",
+        "glass": "Hardened Mineral",
+        "gender": "Men",
+        "warranty": "1 Year Brand Warranty"
+      },
+      "tags": [
+        "a-one",
+        "a one",
+        "cushion",
+        "blue dial",
+        "leather",
+        "classic"
+      ],
+      "featured": false,
+      "newArrival": true,
+      "bestSeller": false,
+      "status": "published",
+      "createdAt": "2026-12-18T14:00:00.000Z",
+      "updatedAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": "p_patek_day_date",
+      "slug": "patek-day-date",
+      "name": "Patek Philippe Day-Date",
+      "shortDescription": "Tiffany-style turquoise dial, gold bezel and two-tone gold bracelet with day-date window.",
+      "description": "Patek Philippe Day-Date is the showstopper of the collection. A bright Tiffany-style turquoise dial sits inside a warm gold-tone bezel, held by slim gold hands and markers with a day-date window at three o'clock.\n\nThe two-tone gold and steel bracelet gives it a luxurious weight and shine, tapering neatly to the clasp. The 40 mm case looks refined on every wrist.\n\nBlack, black-gold, blue and green dial variants are also available — a bold, celebratory piece for weddings and special occasions.",
+      "price": 5999,
+      "salePrice": 3999,
+      "sku": "JW-LUX-029",
+      "categoryId": "cat_luxury",
+      "images": [
+        "/images/watches/patek-day-date.jpg",
+        "/images/watches/patek-day-date-1.jpg",
+        "/images/watches/patek-day-date-2.jpg",
+        "/images/watches/patek-day-date-3.jpg",
+        "/images/watches/patek-day-date-4.jpg"
+      ],
+      "stock": 8,
+      "specs": {
+        "brand": "Patek Philippe",
+        "model": "Nautilus Day-Date",
+        "movement": "Japanese Quartz",
+        "caseMaterial": "Gold-Tone & Stainless Steel",
+        "caseSize": "40 mm",
+        "dialColor": "Tiffany Blue",
+        "strapMaterial": "Two-Tone Stainless Steel",
+        "strapColor": "Gold & Silver",
+        "waterResistance": "5 ATM",
+        "glass": "Sapphire-Coated Mineral",
+        "gender": "Men",
+        "warranty": "1 Year Brand Warranty"
+      },
+      "tags": [
+        "patek philippe",
+        "day-date",
+        "tiffany blue",
+        "two-tone",
+        "luxury"
+      ],
+      "featured": false,
+      "newArrival": true,
+      "bestSeller": false,
+      "status": "published",
+      "createdAt": "2026-12-18T15:00:00.000Z",
+      "updatedAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": "p_rolex_gmt_semi_automatic",
+      "slug": "rolex-gmt-semi-automatic",
+      "name": "Rolex GMT-Master II Semi Automatic",
+      "shortDescription": "Two-tone gold and steel GMT-Master II with black dial and black-gold 24-hour bezel.",
+      "description": "Rolex GMT-Master II Semi Automatic is the dressier side of the GMT icon. A two-tone yellow-gold and steel bracelet frames a black dial with luminous markers and Mercedes-style hands, while the black and gold 24-hour bezel adds a rich, evening-ready finish.\n\nThe semi-automatic movement keeps time smoothly, and the magnified date window under the cyclops lens keeps everyday use practical. The 40 mm case pairs beautifully with both formals and smart-casual wear.\n\nA bold, luxurious take on the traveller's watch for those who like a little gold on the wrist.",
+      "price": 7499,
+      "salePrice": 4999,
+      "sku": "JW-SPT-030",
+      "categoryId": "cat_sports",
+      "images": [
+        "/images/watches/rolex-gmt-semi-automatic.jpg",
+        "/images/watches/rolex-gmt-semi-automatic-1.jpg",
+        "/images/watches/rolex-gmt-semi-automatic-2.jpg"
+      ],
+      "stock": 8,
+      "specs": {
+        "brand": "Rolex",
+        "model": "GMT-Master II Semi Automatic",
+        "movement": "Automatic (Self-Winding)",
+        "caseMaterial": "Two-Tone Gold & Stainless Steel",
+        "caseSize": "40 mm",
+        "dialColor": "Black",
+        "strapMaterial": "Two-Tone Stainless Steel",
+        "strapColor": "Gold & Silver",
+        "waterResistance": "5 ATM",
+        "glass": "Sapphire-Coated Mineral",
+        "gender": "Men",
+        "warranty": "1 Year Brand Warranty"
+      },
+      "tags": [
+        "rolex",
+        "gmt",
+        "gold",
+        "two-tone",
+        "semi automatic",
+        "sports"
+      ],
+      "featured": false,
+      "newArrival": true,
+      "bestSeller": false,
+      "status": "published",
+      "createdAt": "2026-12-18T16:00:00.000Z",
+      "updatedAt": "2026-12-19T10:00:00.000Z"
     }
   ],
   "reviews": [
