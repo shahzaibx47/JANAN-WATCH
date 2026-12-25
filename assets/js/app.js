@@ -316,11 +316,16 @@
      ------------------------------------------------------------ */
   function upsertProductSchema(p) {
     if (!p) return;
-   document.title = p.name + " — Price in Pakistan | Janan Watch";
+    document.title = p.name + " — Price in Pakistan | Janan Watch";
     var metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc && p.shortDescription) {
       metaDesc.setAttribute("content", p.shortDescription + " Buy online at Janan Watch.");
     }
+
+    var price = p.salePrice != null ? p.salePrice : p.price;
+    var imgs = (p.images || []).map(function (img) {
+      return new URL(asset(img), window.location.origin).href;
+    });
 
     var existing = document.getElementById("janan-product-schema");
     if (existing) existing.remove();
@@ -693,10 +698,123 @@
     "6000-7999": "Rs 6,000 – 7,999", "over-8000": "Rs 8,000 & above"
   };
 
+  function initCatalog() {
+    var grid = document.querySelector("[data-catalog-grid], [data-products-grid], .catalog-grid, .products-grid");
+    if (!grid) return;
+
+    var params = new URLSearchParams(location.search);
+    var searchInput = document.querySelector("[data-catalog-search], input[placeholder*='SKU'], input[placeholder*='Search name']");
+    var sortSelect = document.querySelector("[data-catalog-sort], select");
+    var countEl = document.querySelector("[data-catalog-count]");
+
+    function collectFilterParams() {
+      var next = new URLSearchParams();
+      var qVal = searchInput ? String(searchInput.value || "").trim() : String(params.get("q") || "").trim();
+      if (qVal) next.set("q", qVal);
+
+      var checkedCats = Array.prototype.slice.call(document.querySelectorAll('input[name="category"]:checked, input[data-filter="category"]:checked'))
+        .map(function (el) { return el.value; }).filter(Boolean);
+      if (checkedCats.length) next.set("category", checkedCats.join(","));
+
+      var priceChecked = document.querySelector('input[name="price"]:checked, input[data-filter="price"]:checked');
+      if (priceChecked && priceChecked.value) next.set("price", priceChecked.value);
+
+      var checkedColors = Array.prototype.slice.call(document.querySelectorAll('input[name="color"]:checked, input[data-filter="color"]:checked'))
+        .map(function (el) { return el.value; }).filter(Boolean);
+      if (checkedColors.length) next.set("color", checkedColors.join(","));
+
+      var checkedStraps = Array.prototype.slice.call(document.querySelectorAll('input[name="strap"]:checked, input[data-filter="strap"]:checked'))
+        .map(function (el) { return el.value; }).filter(Boolean);
+      if (checkedStraps.length) next.set("strap", checkedStraps.join(","));
+
+      var movChecked = document.querySelector('input[name="movement"]:checked, input[data-filter="movement"]:checked');
+      if (movChecked && movChecked.value) next.set("movement", movChecked.value);
+
+      if (document.querySelector('input[name="availability"]:checked, input[data-availability]:checked')) {
+        next.set("availability", "in-stock");
+      }
+
+      if (sortSelect && sortSelect.value) next.set("sort", sortSelect.value);
+      return next;
+    }
+
+    function render(activeParams) {
+      var res = queryProducts(activeParams || params, 12);
+      grid.innerHTML = res.items.length
+        ? res.items.map(function (p) { return cardHTML(p); }).join("")
+        : '<p class="catalog-empty">No watches match the selected filters.</p>';
+      if (countEl) countEl.textContent = res.total + " watches";
+    }
+
+    document.addEventListener("change", function (e) {
+      var target = e.target;
+      if (!target) return;
+      if (target.matches('input[type="checkbox"], input[type="radio"], select')) {
+        if (target.closest(".filters, .catalog-sidebar, aside") || target === sortSelect) {
+          params = collectFilterParams();
+          render(params);
+        }
+      }
+    });
+
+    if (searchInput) {
+      searchInput.addEventListener("input", function () {
+        params = collectFilterParams();
+        render(params);
+      });
+    }
+
+    render(params);
+  }
+
+  /* ------------------------------------------------------------
+     Delegated Cart & Wishlist actions
+     ------------------------------------------------------------ */
+  function initActions() {
+    document.addEventListener("click", function (e) {
+      var wishBtn = e.target.closest("[data-wish]");
+      if (wishBtn) {
+        var wid = wishBtn.getAttribute("data-wish");
+        var wp = findProduct(wid);
+        if (wp) {
+          toggleWishlist({
+            productId: wp.id,
+            slug: wp.slug,
+            name: wp.name,
+            price: wp.salePrice != null ? wp.salePrice : wp.price,
+            image: wp.images[0]
+          });
+        }
+        return;
+      }
+
+      var addBtn = e.target.closest("[data-add]");
+      if (addBtn) {
+        var pid = addBtn.getAttribute("data-add");
+        var qty = Number(addBtn.getAttribute("data-qty") || 1) || 1;
+        var p = findProduct(pid);
+        if (p) {
+          addToCart({
+            productId: p.id,
+            slug: p.slug,
+            name: p.name,
+            price: p.salePrice != null ? p.salePrice : p.price,
+            image: p.images[0],
+            sku: p.sku,
+            stock: p.stock
+          }, qty);
+        }
+      }
+    });
+  }
+
+  syncBadges();
   initHeader();
   initSettingsLinks();
   initReveal();
   initHero();
   initHome();
+  initCatalog();
+  initActions();
   initProductSchemaIfNeeded();
 })();
