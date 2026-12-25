@@ -112,20 +112,12 @@ window.JANAN_DB = {
       "order": 5
     },
     {
-      "id": "cat_couple",
-      "slug": "couple",
-      "name": "Couple",
-      "description": "Matching his-and-hers timepieces for couples who wear their time together.",
-      "image": "/images/watches/rolex-couple.jpg",
-      "order": 6
-    },
-    {
       "id": "cat_ladies",
       "slug": "ladies",
       "name": "Ladies",
       "description": "Elegant, refined timepieces designed for her wrist.",
-      "image": "/images/watches/poruis-ladies.jpg",
-      "order": 7
+      "image": "/images/watches/rado-ladies.jpg",
+      "order": 6
     }
   ],
   "products": [
@@ -1033,6 +1025,52 @@ window.JANAN_DB = {
       "updatedAt": "2026-12-19T10:00:00.000Z"
     },
     {
+      "id": "p_rado_ladies",
+      "slug": "rado-ladies",
+      "name": "Rado Ladies",
+      "shortDescription": "Ladies gold-tone Rado with a pearl-white dial, sparkling crystal markers and two-tone bracelet.",
+      "description": "Rado Ladies is made to shine. A polished gold-tone bezel frames a pearl-white dial set with sparkling crystal hour markers and delicate gold hands.\n\nThe two-tone gold and steel bracelet feels light on the wrist and easy to style, whether with a casual kurta or an evening dress. The date window at three o'clock adds everyday practicality.\n\nAvailable in black, white and champagne dial variants — a graceful gift for her, presented in premium Janan Watch packaging.",
+      "price": 12999,
+      "salePrice": 8999,
+      "sku": "JW-LDS-024",
+      "categoryId": "cat_ladies",
+      "images": [
+        "/images/watches/rado-ladies.jpg",
+        "/images/watches/rado-ladies-1.jpg",
+        "/images/watches/rado-ladies-2.jpg"
+      ],
+      "stock": 6,
+      "specs": {
+        "brand": "Rado",
+        "model": "Ladies Gold Crystal",
+        "movement": "Japanese Quartz",
+        "caseMaterial": "Gold-Tone Stainless Steel",
+        "caseSize": "34 mm",
+        "dialColor": "White Pearl",
+        "strapMaterial": "Two-Tone Stainless Steel",
+        "strapColor": "Gold & Silver",
+        "waterResistance": "3 ATM",
+        "glass": "Hardened Mineral",
+        "gender": "Women",
+        "warranty": "1 Year Brand Warranty"
+      },
+      "tags": [
+        "rado",
+        "ladies",
+        "female",
+        "women",
+        "gold",
+        "crystal",
+        "elegant"
+      ],
+      "featured": true,
+      "newArrival": true,
+      "bestSeller": false,
+      "status": "published",
+      "createdAt": "2026-12-19T08:15:00.000Z",
+      "updatedAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
       "id": "p_cartier_ballon",
       "slug": "cartier-ballon",
       "name": "Cartier Ballon Bleu Semi Automatic",
@@ -1223,10 +1261,10 @@ window.JANAN_DB = {
       "id": "p_rolex_gmt",
       "slug": "rolex-gmt",
       "name": "Rolex GMT-Master II",
-      "shortDescription": "Black-and-red 24-hour bezel, black dial and Oyster-style steel bracelet — built for movement.",
-      "description": "Rolex GMT-Master II is the traveller's icon. A black dial is framed by a black and red two-tone 24-hour ceramic bezel, with luminous hour markers and Mercedes-style hands that stay readable day or night.\n\nThe brushed Oyster-style steel bracelet is robust yet comfortable, and the magnified date window at three o'clock keeps everyday use practical. The 40 mm case wears with confident proportions.\n\nAvailable with black-green, blue-black and blue-red bezel combinations — ask us on WhatsApp for the full selection.",
+      "shortDescription": "Iconic GMT-Master II with a two-tone 24-hour bezel, black dial and steel or two-tone gold bracelet — built for movement.",
+      "description": "Rolex GMT-Master II is the traveller's icon. A black dial is framed by a bold two-tone 24-hour bezel, with luminous hour markers and Mercedes-style hands that stay readable day or night.\n\nThe brushed Oyster-style bracelet is robust yet comfortable, and the magnified date window at three o'clock keeps everyday use practical. The 40 mm case wears with confident proportions.\n\nAvailable with red-black, green-black, blue-black and two-tone gold variants — ask us on WhatsApp for the full selection.",
       "price": 6999,
-      "salePrice": 5499,
+      "salePrice": 5500,
       "sku": "JW-SPT-027",
       "categoryId": "cat_sports",
       "images": [
@@ -1235,7 +1273,10 @@ window.JANAN_DB = {
         "/images/watches/rolex-gmt-2.jpg",
         "/images/watches/rolex-gmt-3.jpg",
         "/images/watches/rolex-gmt-4.jpg",
-        "/images/watches/rolex-gmt-5.jpg"
+        "/images/watches/rolex-gmt-5.jpg",
+        "/images/watches/rolex-gmt-6.jpg",
+        "/images/watches/rolex-gmt-7.jpg",
+        "/images/watches/rolex-gmt-8.jpg"
       ],
       "stock": 9,
       "specs": {
@@ -1257,9 +1298,10 @@ window.JANAN_DB = {
         "gmt",
         "pepsi",
         "ceramic bezel",
-        "sports"
+        "sports",
+        "two-tone"
       ],
-      "featured": false,
+      "featured": true,
       "newArrival": true,
       "bestSeller": false,
       "status": "published",
