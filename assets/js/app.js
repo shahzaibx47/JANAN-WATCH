@@ -391,9 +391,9 @@
 
   function matchesColors(p, selected) {
     if (!selected.length) return true;
-    var dial = String(p.specs.dialColor || "").toLowerCase();
-    var strapColor = String(p.specs.strapColor || "").toLowerCase();
-    var caseMaterial = String(p.specs.caseMaterial || "").toLowerCase();
+    var dial = String((p.specs && p.specs.dialColor) || "").toLowerCase();
+    var strapColor = String((p.specs && p.specs.strapColor) || "").toLowerCase();
+    var caseMaterial = String((p.specs && p.specs.caseMaterial) || "").toLowerCase();
     return selected.some(function (color) {
       return (COLOR_MATCHERS[color] || [color]).some(function (needle) {
         return dial.indexOf(needle) !== -1 || strapColor.indexOf(needle) !== -1 || caseMaterial.indexOf(needle) !== -1;
@@ -403,7 +403,7 @@
 
   function matchesStrap(p, selected) {
     if (!selected.length) return true;
-    var strap = String(p.specs.strapMaterial || "").toLowerCase();
+    var strap = String((p.specs && p.specs.strapMaterial) || "").toLowerCase();
     return selected.some(function (s) {
       return s === "leather" ? strap.indexOf("leather") !== -1
         : s === "rubber" ? strap.indexOf("rubber") !== -1
@@ -416,14 +416,14 @@
   }
 
   function queryProducts(params, perPage) {
-    perPage = perPage || 9;
+    perPage = perPage || 30;
     var page = Math.max(1, Number(params.get("page") || 1) || 1);
     var items = ratedProducts.slice();
     var term = String(params.get("q") || "").trim().toLowerCase();
 
     if (term) {
       items = items.filter(function (p) {
-        return [p.name, p.sku, p.shortDescription, p.categoryName, p.tags.join(" "), p.specs.model || ""]
+        return [p.name, p.sku, p.shortDescription, p.categoryName, (p.tags || []).join(" "), (p.specs && p.specs.model) || ""]
           .join(" ").toLowerCase().indexOf(term) !== -1;
       });
     }
@@ -446,7 +446,7 @@
     if (straps.length) items = items.filter(function (p) { return matchesStrap(p, straps); });
 
     var movement = params.get("movement");
-    if (movement) items = items.filter(function (p) { return String(p.specs.movement || "").toLowerCase().indexOf(movement.toLowerCase()) !== -1; });
+    if (movement) items = items.filter(function (p) { return String((p.specs && p.specs.movement) || "").toLowerCase().indexOf(movement.toLowerCase()) !== -1; });
 
     if (params.get("availability") === "in-stock") items = items.filter(function (p) { return p.stock > 0; });
 
@@ -534,7 +534,7 @@
         if (hintBlock) hintBlock.hidden = true;
         var lower = term.toLowerCase();
         var found = ratedProducts.filter(function (p) {
-          return [p.name, p.sku, p.shortDescription, p.categoryName, p.tags.join(" "), p.specs.model || ""]
+          return [p.name, p.sku, p.shortDescription, p.categoryName, (p.tags || []).join(" "), (p.specs && p.specs.model) || ""]
             .join(" ").toLowerCase().indexOf(lower) !== -1;
         }).slice(0, 6);
         if (resultsEl) {
@@ -699,61 +699,86 @@
   };
 
   function initCatalog() {
-    var grid = document.querySelector("[data-catalog-grid], [data-products-grid], .catalog-grid, .products-grid");
+    var grid = document.querySelector("[data-product-grid]");
     if (!grid) return;
 
     var params = new URLSearchParams(location.search);
-    var searchInput = document.querySelector("[data-catalog-search], input[placeholder*='SKU'], input[placeholder*='Search name']");
-    var sortSelect = document.querySelector("[data-catalog-sort], select");
+    var searchInput = document.querySelector('.catalog-search input[name="q"]');
+    var sortSelect = document.querySelector("[data-sort-select]");
     var countEl = document.querySelector("[data-catalog-count]");
+    var emptyEl = document.querySelector("[data-catalog-empty]");
+
+    if (searchInput && params.get("q")) searchInput.value = params.get("q");
+    if (sortSelect && params.get("sort")) sortSelect.value = params.get("sort");
+
+    function syncInputsFromParams() {
+      ["category", "color", "strap"].forEach(function (key) {
+        var vals = listParam(params, key);
+        document.querySelectorAll('input[data-filter="' + key + '"]').forEach(function (el) {
+          el.checked = vals.indexOf(el.getAttribute("data-value")) !== -1;
+        });
+      });
+      ["price", "movement", "rating"].forEach(function (key) {
+        var val = params.get(key) || "";
+        document.querySelectorAll('input[data-filter="' + key + '"]').forEach(function (el) {
+          el.checked = val !== "" && el.getAttribute("data-value") === val;
+        });
+      });
+      var avail = document.querySelector('input[data-filter="availability"]');
+      if (avail) avail.checked = params.get("availability") === "in-stock";
+      var flagVal = params.get("flag") || "";
+      document.querySelectorAll('input[data-filter="flag"]').forEach(function (el) {
+        el.checked = flagVal !== "" && el.getAttribute("data-value") === flagVal;
+      });
+    }
 
     function collectFilterParams() {
       var next = new URLSearchParams();
-      var qVal = searchInput ? String(searchInput.value || "").trim() : String(params.get("q") || "").trim();
+      var qVal = searchInput ? String(searchInput.value || "").trim() : "";
       if (qVal) next.set("q", qVal);
 
-      var checkedCats = Array.prototype.slice.call(document.querySelectorAll('input[name="category"]:checked, input[data-filter="category"]:checked'))
-        .map(function (el) { return el.value; }).filter(Boolean);
-      if (checkedCats.length) next.set("category", checkedCats.join(","));
+      ["category", "color", "strap"].forEach(function (key) {
+        var vals = Array.prototype.slice.call(document.querySelectorAll('input[data-filter="' + key + '"]:checked'))
+          .map(function (el) { return el.getAttribute("data-value"); }).filter(Boolean);
+        if (vals.length) next.set(key, vals.join(","));
+      });
 
-      var priceChecked = document.querySelector('input[name="price"]:checked, input[data-filter="price"]:checked');
-      if (priceChecked && priceChecked.value) next.set("price", priceChecked.value);
+      ["price", "movement", "rating"].forEach(function (key) {
+        var checked = document.querySelector('input[data-filter="' + key + '"]:checked');
+        if (checked && checked.getAttribute("data-value")) {
+          next.set(key, checked.getAttribute("data-value"));
+        }
+      });
 
-      var checkedColors = Array.prototype.slice.call(document.querySelectorAll('input[name="color"]:checked, input[data-filter="color"]:checked'))
-        .map(function (el) { return el.value; }).filter(Boolean);
-      if (checkedColors.length) next.set("color", checkedColors.join(","));
-
-      var checkedStraps = Array.prototype.slice.call(document.querySelectorAll('input[name="strap"]:checked, input[data-filter="strap"]:checked'))
-        .map(function (el) { return el.value; }).filter(Boolean);
-      if (checkedStraps.length) next.set("strap", checkedStraps.join(","));
-
-      var movChecked = document.querySelector('input[name="movement"]:checked, input[data-filter="movement"]:checked');
-      if (movChecked && movChecked.value) next.set("movement", movChecked.value);
-
-      if (document.querySelector('input[name="availability"]:checked, input[data-availability]:checked')) {
+      if (document.querySelector('input[data-filter="availability"]:checked')) {
         next.set("availability", "in-stock");
       }
 
-      if (sortSelect && sortSelect.value) next.set("sort", sortSelect.value);
+      var flagChecked = document.querySelector('input[data-filter="flag"]:checked');
+      if (flagChecked) next.set("flag", flagChecked.getAttribute("data-value"));
+
+      if (sortSelect && sortSelect.value && sortSelect.value !== "featured") {
+        next.set("sort", sortSelect.value);
+      }
       return next;
     }
 
     function render(activeParams) {
-      var res = queryProducts(activeParams || params, 12);
-      grid.innerHTML = res.items.length
-        ? res.items.map(function (p) { return cardHTML(p); }).join("")
-        : '<p class="catalog-empty">No watches match the selected filters.</p>';
-      if (countEl) countEl.textContent = res.total + " watches";
+      var res = queryProducts(activeParams, 30);
+      if (emptyEl) emptyEl.hidden = res.items.length > 0;
+      grid.innerHTML = res.items.map(function (p) { return cardHTML(p); }).join("");
+      if (countEl) countEl.innerHTML = "<strong>" + res.total + "</strong> watches";
     }
+
+    syncInputsFromParams();
+    render(params);
 
     document.addEventListener("change", function (e) {
       var target = e.target;
       if (!target) return;
-      if (target.matches('input[type="checkbox"], input[type="radio"], select')) {
-        if (target.closest(".filters, .catalog-sidebar, aside") || target === sortSelect) {
-          params = collectFilterParams();
-          render(params);
-        }
+      if (target.matches("[data-filter]") || target === sortSelect) {
+        params = collectFilterParams();
+        render(params);
       }
     });
 
@@ -763,8 +788,6 @@
         render(params);
       });
     }
-
-    render(params);
   }
 
   /* ------------------------------------------------------------
