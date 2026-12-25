@@ -657,54 +657,7 @@ window.JANAN_DB = {
       "createdAt": "2026-12-18T14:15:00.000Z",
       "updatedAt": "2026-12-19T10:00:00.000Z"
     },
-    {
-      "id": "p_rolex_couple",
-      "slug": "rolex-couple",
-      "name": "Rolex Couple",
-      "shortDescription": "A matching his-and-hers GMT set in two-tone gold, full gold and steel — made for couples who wear their time together.",
-      "description": "The Rolex Couple set is the gift that speaks for both of you. Built on the iconic GMT-Master II silhouette, the collection pairs two-tone gold and steel, full yellow-gold and steel finishes so you can choose a matching his-and-hers combination.\n\nEach watch carries a deep black dial with luminous hour markers, a 24-hour bezel with coloured ceramic inlays, a magnified date window and the signature five-link Jubilee-style bracelet. The 40 mm case wears confidently on every wrist.\n\nPresented in a signature green gift box, it is a ready-made choice for weddings, anniversaries and every milestone worth marking together.",
-      "price": 14999,
-      "salePrice": 9999,
-      "sku": "JW-CPL-013",
-      "categoryId": "cat_couple",
-      "images": [
-        "/images/watches/rolex-couple.jpg",
-        "/images/watches/rolex-couple-1.jpg",
-        "/images/watches/rolex-couple-2.jpg",
-        "/images/watches/rolex-couple-3.jpg",
-        "/images/watches/rolex-couple-4.jpg",
-        "/images/watches/rolex-couple-5.jpg"
-      ],
-      "stock": 6,
-      "specs": {
-        "brand": "Rolex",
-        "model": "GMT-Master II Couple Set",
-        "movement": "Automatic (Self-Winding)",
-        "caseMaterial": "Two-Tone Gold & Stainless Steel",
-        "caseSize": "40 mm",
-        "dialColor": "Black",
-        "strapMaterial": "Two-Tone Stainless Steel",
-        "strapColor": "Gold & Silver",
-        "waterResistance": "10 ATM",
-        "glass": "Sapphire-Coated Mineral",
-        "gender": "Unisex",
-        "warranty": "1 Year Brand Warranty"
-      },
-      "tags": [
-        "rolex",
-        "couple",
-        "gmt",
-        "two-tone",
-        "gift set",
-        "his and hers"
-      ],
-      "featured": true,
-      "newArrival": true,
-      "bestSeller": false,
-      "status": "published",
-      "createdAt": "2026-12-19T09:00:00.000Z",
-      "updatedAt": "2026-12-19T10:00:00.000Z"
-    },
+
     {
       "id": "p_rolex_datejust",
       "slug": "rolex-datejust",
@@ -1168,52 +1121,7 @@ window.JANAN_DB = {
       "createdAt": "2026-12-18T14:45:00.000Z",
       "updatedAt": "2026-12-19T10:00:00.000Z"
     },
-    {
-      "id": "p_poruis_ladies",
-      "slug": "poruis-ladies",
-      "name": "Poruis Ladies",
-      "shortDescription": "Ladies gold-tone Poruis with a pearl-white dial, sparkling crystal markers and two-tone bracelet.",
-      "description": "Poruis Ladies is made to shine. A polished gold-tone bezel frames a pearl-white dial set with sparkling crystal hour markers and delicate gold hands.\n\nThe two-tone gold and steel bracelet feels light on the wrist and easy to style, whether with a casual kurta or an evening dress. The date window at three o'clock adds everyday practicality.\n\nAvailable in black, white and champagne dial variants — a graceful gift for her, presented in premium Janan Watch packaging.",
-      "price": 12999,
-      "salePrice": 8999,
-      "sku": "JW-LDS-024",
-      "categoryId": "cat_ladies",
-      "images": [
-        "/images/watches/poruis-ladies.jpg",
-        "/images/watches/poruis-ladies-1.jpg",
-        "/images/watches/poruis-ladies-2.jpg"
-      ],
-      "stock": 6,
-      "specs": {
-        "brand": "Poruis",
-        "model": "Ladies Gold Crystal",
-        "movement": "Japanese Quartz",
-        "caseMaterial": "Gold-Tone Stainless Steel",
-        "caseSize": "34 mm",
-        "dialColor": "White Pearl",
-        "strapMaterial": "Two-Tone Stainless Steel",
-        "strapColor": "Gold & Silver",
-        "waterResistance": "3 ATM",
-        "glass": "Hardened Mineral",
-        "gender": "Women",
-        "warranty": "1 Year Brand Warranty"
-      },
-      "tags": [
-        "poruis",
-        "ladies",
-        "female",
-        "women",
-        "gold",
-        "crystal",
-        "elegant"
-      ],
-      "featured": true,
-      "newArrival": true,
-      "bestSeller": false,
-      "status": "published",
-      "createdAt": "2026-12-19T08:15:00.000Z",
-      "updatedAt": "2026-12-19T10:00:00.000Z"
-    },
+ 
     {
       "id": "p_rolex_day_date",
       "slug": "rolex-day-date",
@@ -1318,7 +1226,7 @@ window.JANAN_DB = {
       "shortDescription": "Black-and-red 24-hour bezel, black dial and Oyster-style steel bracelet — built for movement.",
       "description": "Rolex GMT-Master II is the traveller's icon. A black dial is framed by a black and red two-tone 24-hour ceramic bezel, with luminous hour markers and Mercedes-style hands that stay readable day or night.\n\nThe brushed Oyster-style steel bracelet is robust yet comfortable, and the magnified date window at three o'clock keeps everyday use practical. The 40 mm case wears with confident proportions.\n\nAvailable with black-green, blue-black and blue-red bezel combinations — ask us on WhatsApp for the full selection.",
       "price": 6999,
-      "salePrice": 4599,
+      "salePrice": 5499,
       "sku": "JW-SPT-027",
       "categoryId": "cat_sports",
       "images": [
@@ -1326,7 +1234,8 @@ window.JANAN_DB = {
         "/images/watches/rolex-gmt-1.jpg",
         "/images/watches/rolex-gmt-2.jpg",
         "/images/watches/rolex-gmt-3.jpg",
-        "/images/watches/rolex-gmt-4.jpg"
+        "/images/watches/rolex-gmt-4.jpg",
+        "/images/watches/rolex-gmt-5.jpg"
       ],
       "stock": 9,
       "specs": {
