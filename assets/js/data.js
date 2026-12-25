@@ -398,7 +398,7 @@ window.JANAN_DB = {
     },
     
    
-   
+  
     {
       "id": "p_big_bang_white",
       "slug": "big-bang-white",
