@@ -316,13 +316,14 @@
      ------------------------------------------------------------ */
   function upsertProductSchema(p) {
     if (!p) return;
+   document.title = p.name + " — Price in Pakistan | Janan Watch";
+    var metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc && p.shortDescription) {
+      metaDesc.setAttribute("content", p.shortDescription + " Buy online at Janan Watch.");
+    }
+
     var existing = document.getElementById("janan-product-schema");
     if (existing) existing.remove();
-
-    var price = p.salePrice != null ? p.salePrice : p.price;
-    var imgs = (p.images || []).map(function (img) {
-      return new URL(asset(img), window.location.origin).href;
-    });
 
     var payload = {
       "@context": "https://schema.org/",
