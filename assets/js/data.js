@@ -585,9 +585,9 @@ window.JANAN_DB = {
     {
       "id": "p_rolex_datejust_two_tone",
       "slug": "rolex-datejust-two-tone",
-      "name": "Rolex Datejust Two-Tone",
+      "name": "Rolex Two-Tone",
       "shortDescription": "Black diamond-set dial, dark fluted bezel and two-tone steel and black Jubilee bracelet.",
-      "description": "Rolex Datejust Two-Tone takes the classic Datejust formula and gives it a bolder, modern edge. A glossy black dial is set with sparkling diamond hour markers and sits under a dark fluted bezel that catches the light from every angle.\n\nThe five-link Jubilee-style bracelet alternates brushed steel links with black centre links, wrapping smoothly around the wrist for all-day comfort. The 41 mm case has real presence without feeling bulky, and the magnified date window at three o'clock keeps it practical.\n\nFrom a dark suit in the evening to smart-casual weekends, this is the watch that quietly commands attention.",
+      "description": "Rolex Two-Tone takes the classic Datejust formula and gives it a bolder, modern edge. A glossy black dial is set with sparkling diamond hour markers and sits under a dark fluted bezel that catches the light from every angle.\n\nThe five-link Jubilee-style bracelet alternates brushed steel links with black centre links, wrapping smoothly around the wrist for all-day comfort. The 41 mm case has real presence without feeling bulky, and the magnified date window at three o'clock keeps it practical.\n\nFrom a dark suit in the evening to smart-casual weekends, this is the watch that quietly commands attention.",
       "price": 5999,
       "salePrice": 3999,
       "sku": "JW-LUX-032",
