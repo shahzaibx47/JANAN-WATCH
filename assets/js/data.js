@@ -539,49 +539,7 @@ window.JANAN_DB = {
       "updatedAt": "2026-12-19T10:00:00.000Z"
     },
     
-    {
-      "id": "p_rolex_datejust",
-      "slug": "rolex-datejust",
-      "name": "Rolex Datejust",
-      "shortDescription": "Black dial, fluted steel bezel and magnified date window on a Jubilee-style bracelet.",
-      "description": "Rolex Datejust is the definition of a do-everything luxury watch. A glossy black dial sets off polished hands, luminous markers and the signature magnified date window at three o'clock.\n\nThe fluted bezel catches the light from every angle, while the five-link Jubilee-style steel bracelet wraps smoothly around the wrist for all-day comfort. The 41 mm case has real presence without feeling bulky.\n\nFrom a white shirt in the boardroom to a shalwar kameez on Eid, this is the watch that never looks out of place.",
-      "price": 5499,
-      "salePrice": 3500,
-      "sku": "JW-LUX-014",
-      "categoryId": "cat_luxury",
-      "images": [
-        "/images/watches/rolex-datejust.jpg"
-      ],
-      "stock": 10,
-      "specs": {
-        "brand": "Rolex",
-        "model": "Oyster Perpetual Datejust",
-        "movement": "Japanese Quartz",
-        "caseMaterial": "Stainless Steel",
-        "caseSize": "41 mm",
-        "dialColor": "Black",
-        "strapMaterial": "Stainless Steel",
-        "strapColor": "Silver",
-        "waterResistance": "5 ATM",
-        "glass": "Sapphire-Coated Mineral",
-        "gender": "Men",
-        "warranty": "1 Year Brand Warranty"
-      },
-      "tags": [
-        "rolex",
-        "datejust",
-        "black dial",
-        "fluted bezel",
-        "jubilee",
-        "luxury"
-      ],
-      "featured": false,
-      "newArrival": true,
-      "bestSeller": false,
-      "status": "published",
-      "createdAt": "2026-12-18T15:30:00.000Z",
-      "updatedAt": "2026-12-19T10:00:00.000Z"
-    },
+    
     {
       "id": "p_rolex_datejust_two_tone",
       "slug": "rolex-datejust-two-tone",
